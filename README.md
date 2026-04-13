@@ -149,10 +149,3 @@ The application runs entirely client-side — no server or build step needed.
 | **Visualization** | Representing data structure state as interactive HTML elements in real time |
 
 ---
-
-## References
-
-- Brown, M. H. (1998). *Algorithm Visualization: The State of the Field.*
-- Hundhausen, D. (2000). *The Role of Visual Representation in Algorithm and Data Structure Understanding.*
-- Shaffer, M. (2009). *Exploring the Efficacy of Data Structure Visualizations.*
-- Stasko, J. T. (1998). *Visualizing Data Structures and Algorithms.*
